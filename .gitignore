@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+logs/checkpoints/
+*.pkl
+
+# raw and rebuilt data are never committed
+data_raw/
+data_derived/rebuilt/
+*.zip
+WF-PPG*/

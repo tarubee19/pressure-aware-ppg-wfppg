@@ -1,0 +1,9 @@
+# Versions used for the final verification (Python 3.13). The original Colab versions were not recorded.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+statsmodels>=0.14
+pytest>=8
+requests>=2.31
