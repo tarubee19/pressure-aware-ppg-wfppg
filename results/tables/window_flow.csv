@@ -1,0 +1,8 @@
+step,n_windows
+"windows created (8 s, 4 s step)",9498
+excluded: session with flat pressure,174
+excluded: window with pressure artefact,57
+excluded: session with unusable ECG,75
+excluded: window with invalid ECG reference,42
+excluded: no reliability label,0
+windows analysed,9150

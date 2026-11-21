@@ -1,0 +1,10 @@
+model,algorithm,n_windows,n_unreliable,prevalence_reliable,auroc,auprc_reliable,auprc_unreliable,sensitivity_reliable,specificity_unreliable_rejected,balanced_accuracy,tn,fp,fn,tp,participant_mean_auroc,participant_median_auroc,participant_mean_auprc_unreliable,participant_mean_balanced_accuracy,n_eligible_participants
+A: morphology + quality,gradient boosting,9150,1133,0.87617,0.78030,0.94723,0.53492,0.76400,0.64519,0.70460,731,402,1892,6125,0.81976,0.84500,0.51338,0.70906,22
+B: A + pressure,gradient boosting,9150,1133,0.87617,0.77064,0.94214,0.53238,0.78234,0.64960,0.71597,736,397,1745,6272,0.81961,0.84975,0.51634,0.71573,22
+B_norm: B + session-normalised pressure,gradient boosting,9150,1133,0.87617,0.77167,0.94344,0.53277,0.79069,0.61606,0.70338,698,435,1678,6339,0.81753,0.84150,0.51665,0.70737,22
+C: pressure only,gradient boosting,9150,1133,0.87617,0.53110,0.87959,0.15957,0.81664,0.29126,0.55395,330,803,1470,6547,0.57216,0.58377,0.23509,0.55241,22
+A: morphology + quality,logistic regression,9150,1133,0.87617,0.78884,0.95140,0.54363,0.82512,0.59665,0.71088,676,457,1402,6615,0.82740,0.85301,0.52534,0.70039,22
+B: A + pressure,logistic regression,9150,1133,0.87617,0.77951,0.94647,0.53736,0.84495,0.60724,0.72610,688,445,1243,6774,0.82605,0.85322,0.51833,0.71768,22
+B_norm: B + session-normalised pressure,logistic regression,9150,1133,0.87617,0.77417,0.94399,0.53843,0.85855,0.59929,0.72892,679,454,1134,6883,0.82536,0.85869,0.52196,0.72487,22
+C: pressure only,logistic regression,9150,1133,0.87617,0.52747,0.87953,0.16273,0.86067,0.27979,0.57023,317,816,1117,6900,0.59605,0.60212,0.26272,0.56855,22
+D: single template-correlation heuristic,logistic regression,9150,1133,0.87617,0.73817,0.92624,0.48201,0.79381,0.58694,0.69038,665,468,1653,6364,0.75663,0.80487,0.45479,0.67742,22

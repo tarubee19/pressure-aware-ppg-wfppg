@@ -1,0 +1,20 @@
+subject,session,scope,reason
+01,5,pressure,flat pressure (std 0.000 < 0.5)
+03,0,finger,"wrist-finger sync invalid (lag -0.02 s, r 0.08)"
+03,5,finger,"wrist-finger sync invalid (lag 0.08 s, r 0.13)"
+08,1,pressure,flat pressure (std 0.001 < 0.5)
+13,1,finger,"wrist-finger sync invalid (lag 0.04 s, r 0.09)"
+14,0,pressure,flat pressure (std 0.072 < 0.5)
+18,0,finger,"wrist-finger sync invalid (lag 0.09 s, r 0.06)"
+18,3,finger,"wrist-finger sync invalid (lag 0.15 s, r 0.08)"
+18,5,finger,"wrist-finger sync invalid (lag 0.03 s, r 0.10)"
+20,0,finger,"wrist-finger sync invalid (lag 0.22 s, r 0.06)"
+22,0,reliability,"ECG unusable (std 2.7817, 8 R-peaks in 110 s)"
+22,0,finger,"wrist-finger sync invalid (lag 0.08 s, r 0.15)"
+22,5,finger,"wrist-finger sync invalid (lag 0.06 s, r 0.05)"
+22,6,finger,"wrist-finger sync invalid (lag 0.06 s, r 0.05)"
+24,2,finger,"wrist-finger sync invalid (lag 0.18 s, r 0.05)"
+25,6,finger,"wrist-finger sync invalid (lag 0.05 s, r 0.40)"
+26,2,reliability,"ECG unusable (std 5.0224, 32 R-peaks in 200 s)"
+27,0,finger,"wrist-finger sync invalid (lag 0.01 s, r 0.29)"
+27,4,finger,"wrist-finger sync invalid (lag 0.02 s, r 0.22)"

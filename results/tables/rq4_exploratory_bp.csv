@@ -1,0 +1,4 @@
+model,status,n_sessions,n_participants,mae_mmHg_mean_of_participants,mae_mmHg_pooled_sessions,rmse_mmHg_pooled_sessions
+constant baseline (training-participant mean),exploratory,162,27,8.360,8.225,11.049
+ridge A: PPG features,exploratory,162,27,8.527,8.402,11.181
+ridge B: PPG + pressure features,exploratory,162,27,8.632,8.506,11.276

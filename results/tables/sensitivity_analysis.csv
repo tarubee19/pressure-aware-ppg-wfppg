@@ -1,0 +1,9 @@
+analysis,algorithm,n_windows,n_unreliable,pooled_auroc_A,pooled_auroc_B,mean_participant_dAUROC,ci_lo,ci_hi,p_wilcoxon,n_participants,n_B_better,pooled_dAUROC,pooled_ci_lo,pooled_ci_hi
+primary: 5 bpm threshold,gradient boosting,9150,1133,0.78030,0.77064,-0.00015,-0.00666,0.00644,0.87360,22,13,-0.00966,-0.02372,0.00176
+3 bpm threshold,gradient boosting,9150,1899,0.71939,0.70865,0.00045,-0.00765,0.00796,0.51530,26,15,-0.01074,-0.02150,-0.00013
+10 bpm threshold,gradient boosting,9150,512,0.92295,0.91910,0.00513,-0.00566,0.01851,0.70572,16,7,-0.00386,-0.01707,0.00477
+spectral HR label (5 bpm),gradient boosting,9150,1144,0.73852,0.73068,-0.00070,-0.00456,0.00312,0.96431,23,12,-0.00784,-0.01689,0.00097
+dataset-provided AC signal,gradient boosting,9150,2010,0.83586,0.83381,-0.00076,-0.00464,0.00397,0.12860,27,11,-0.00205,-0.00617,0.00163
+low within-window pressure variation,gradient boosting,4575,421,0.76431,0.74285,-0.01015,-0.02191,0.00282,0.09344,16,6,-0.02146,-0.03686,-0.00795
+post hoc: windows without a PPG HR removed from evaluation,gradient boosting,8941,924,0.73061,0.71877,0.00006,-0.00657,0.00683,0.87360,22,13,-0.01184,-0.02798,0.00232
+secondary: logistic regression,logistic regression,9150,1133,0.78884,0.77951,-0.00135,-0.00811,0.00460,0.89874,22,11,-0.00933,-0.01890,-0.00057
