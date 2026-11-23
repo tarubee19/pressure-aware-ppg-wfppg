@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it and the WF-PPG dataset."
+title: "Pressure-aware PPG analysis on WF-PPG"
+type: software
+authors:
+  - family-names: Achari
+    given-names: Tarun
+date-released: "2026-11-23"
+license: MIT
+repository-code: "https://github.com/tarubee19/pressure-aware-ppg-wfppg"
+keywords:
+  - photoplethysmography
+  - contact pressure
+  - signal quality
+references:
+  - type: article
+    title: "WF-PPG: A wrist-finger dual-channel dataset for studying the impact of contact pressure on PPG morphology"
+    authors:
+      - family-names: Ho
+        given-names: Matthew Yiwen
+      - family-names: Pham
+        given-names: Hung Manh
+      - family-names: Saeed
+        given-names: Aaqib
+      - family-names: Ma
+        given-names: Dong
+    journal: "Scientific Data"
+    volume: 12
+    start: 200
+    year: 2025
+    doi: "10.1038/s41597-025-04453-7"

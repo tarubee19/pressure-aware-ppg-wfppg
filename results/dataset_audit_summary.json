@@ -1,0 +1,92 @@
+{
+ "n_subjects": 27,
+ "n_sessions": 165,
+ "sessions_per_subject": {
+  "6": 24,
+  "7": 3
+ },
+ "total_min": 645.7100000000002,
+ "dur_s_min_med_max": [
+  110.16,
+  240.34,
+  420.72
+ ],
+ "missing_cols_sessions": 0,
+ "nan_frac_max_overall": 0.0,
+ "nonmono_sessions": 0,
+ "dt_med_unique": [
+  0.0016,
+  0.0017,
+  0.0021,
+  0.0024,
+  0.0025
+ ],
+ "pressure_flat_sessions": 3,
+ "p_std_min_med_max": [
+  6.18221526030279e-13,
+  24.900388780139114,
+  182.9622673131328
+ ],
+ "p_range_session_min_med_max": [
+  3.827877571231197e-12,
+  157.55883892916972,
+  10274.391008768906
+ ],
+ "ecg_hr_med_min_med_max": [
+  56.074766355140184,
+  77.92207792207792,
+  105.26315789473685
+ ],
+ "ecg_rr_cv_med_max": [
+  0.06698510133122676,
+  1.8902781305245093
+ ],
+ "sync_valid_sessions": 151,
+ "sync_lag_s_min_med_max": [
+  -0.08,
+  0.05,
+  0.26
+ ],
+ "sync_r_min_med_max": [
+  0.05235304682031119,
+  0.7678685310808663,
+  0.9616860937708488
+ ],
+ "raw_extreme_frac_max": 0.00018155410312273057,
+ "spo2_mean_range": [
+  93.65209920248887,
+  99.00125363151224
+ ],
+ "index_pairs_total": 40891,
+ "ind_bad_order": 0,
+ "ind_oob": 0,
+ "ind_overlap_w": 0,
+ "wrist_types": {
+  "1": 10386,
+  "2E": 9244,
+  "3": 8676,
+  "1L": 9235,
+  "2L": 3350
+ },
+ "finger_types": {
+  "1L": 10887,
+  "2L": 22108,
+  "3": 5762,
+  "2E": 1977,
+  "1": 157
+ },
+ "exclusions_by_scope": {
+  "finger": 14,
+  "pressure": 3,
+  "reliability": 2
+ },
+ "bp": {
+  "n_subjects": 27,
+  "median_sbp_range_within": 11.0,
+  "median_sbp_sd_within": 4.195235392680608,
+  "frac_subjects_ge3_distinct_sbp": 1.0,
+  "frac_sessions_in_identical_pair": 0.024242424242424242,
+  "between_subject_sd_sbp": 10.1478352272782,
+  "bp_feasible": true
+ }
+}

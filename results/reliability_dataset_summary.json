@@ -1,0 +1,15 @@
+{
+ "n_windows": 9150,
+ "n_participants": 27,
+ "prevalence_reliable": 0.8761748633879781,
+ "excluded_sessions_reliability": [
+  "('22', 0)",
+  "('26', 2)"
+ ],
+ "windows_per_participant_min_med_max": [
+  259,
+  348,
+  413
+ ],
+ "participants_with_ge5_each_class": 22
+}

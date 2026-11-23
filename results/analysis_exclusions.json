@@ -1,0 +1,142 @@
+{
+ "session_exclusions": [
+  {
+   "subject": 1,
+   "session": 5,
+   "scope": "pressure",
+   "reason": "flat pressure (std 0.000 < 0.5)"
+  },
+  {
+   "subject": 3,
+   "session": 0,
+   "scope": "finger",
+   "reason": "wrist-finger sync invalid (lag -0.02 s, r 0.08)"
+  },
+  {
+   "subject": 3,
+   "session": 5,
+   "scope": "finger",
+   "reason": "wrist-finger sync invalid (lag 0.08 s, r 0.13)"
+  },
+  {
+   "subject": 8,
+   "session": 1,
+   "scope": "pressure",
+   "reason": "flat pressure (std 0.001 < 0.5)"
+  },
+  {
+   "subject": 13,
+   "session": 1,
+   "scope": "finger",
+   "reason": "wrist-finger sync invalid (lag 0.04 s, r 0.09)"
+  },
+  {
+   "subject": 14,
+   "session": 0,
+   "scope": "pressure",
+   "reason": "flat pressure (std 0.072 < 0.5)"
+  },
+  {
+   "subject": 18,
+   "session": 0,
+   "scope": "finger",
+   "reason": "wrist-finger sync invalid (lag 0.09 s, r 0.06)"
+  },
+  {
+   "subject": 18,
+   "session": 3,
+   "scope": "finger",
+   "reason": "wrist-finger sync invalid (lag 0.15 s, r 0.08)"
+  },
+  {
+   "subject": 18,
+   "session": 5,
+   "scope": "finger",
+   "reason": "wrist-finger sync invalid (lag 0.03 s, r 0.10)"
+  },
+  {
+   "subject": 20,
+   "session": 0,
+   "scope": "finger",
+   "reason": "wrist-finger sync invalid (lag 0.22 s, r 0.06)"
+  },
+  {
+   "subject": 22,
+   "session": 0,
+   "scope": "reliability",
+   "reason": "ECG unusable (std 2.7817, 8 R-peaks in 110 s)"
+  },
+  {
+   "subject": 22,
+   "session": 0,
+   "scope": "finger",
+   "reason": "wrist-finger sync invalid (lag 0.08 s, r 0.15)"
+  },
+  {
+   "subject": 22,
+   "session": 5,
+   "scope": "finger",
+   "reason": "wrist-finger sync invalid (lag 0.06 s, r 0.05)"
+  },
+  {
+   "subject": 22,
+   "session": 6,
+   "scope": "finger",
+   "reason": "wrist-finger sync invalid (lag 0.06 s, r 0.05)"
+  },
+  {
+   "subject": 24,
+   "session": 2,
+   "scope": "finger",
+   "reason": "wrist-finger sync invalid (lag 0.18 s, r 0.05)"
+  },
+  {
+   "subject": 25,
+   "session": 6,
+   "scope": "finger",
+   "reason": "wrist-finger sync invalid (lag 0.05 s, r 0.40)"
+  },
+  {
+   "subject": 26,
+   "session": 2,
+   "scope": "reliability",
+   "reason": "ECG unusable (std 5.0224, 32 R-peaks in 200 s)"
+  },
+  {
+   "subject": 27,
+   "session": 0,
+   "scope": "finger",
+   "reason": "wrist-finger sync invalid (lag 0.01 s, r 0.29)"
+  },
+  {
+   "subject": 27,
+   "session": 4,
+   "scope": "finger",
+   "reason": "wrist-finger sync invalid (lag 0.02 s, r 0.22)"
+  }
+ ],
+ "rq1": {
+  "beats_total": 49369,
+  "beats_invalid_duration": 878,
+  "beats_pressure_artifact": 58,
+  "beats_flat_pressure_sessions": 894,
+  "beats_analysed": 47543,
+  "participants": 27,
+  "median_beats_per_participant": 1733.0
+ },
+ "reliability": {
+  "n_windows": 9150,
+  "n_participants": 27,
+  "prevalence_reliable": 0.8761748633879781,
+  "excluded_sessions_reliability": [
+   "('22', 0)",
+   "('26', 2)"
+  ],
+  "windows_per_participant_min_med_max": [
+   259,
+   348,
+   413
+  ],
+  "participants_with_ge5_each_class": 22
+ }
+}
